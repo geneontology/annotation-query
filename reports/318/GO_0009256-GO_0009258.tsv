@@ -1,0 +1,10 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+RGD	RGD:1310879	Mthfd2l	PMID:21163947		GO:0009256	10-formyltetrahydrofolate metabolic process	IDA		RGD:1310879	PANTHER:PTHR48099	20130531		NCBITaxon:10116
+UniProt	RGD:621294	Aldh1l1	PMID:10585460		GO:0009258	10-formyltetrahydrofolate catabolic process	IMP		RGD:621294	PANTHER:PTHR11699	20210922		NCBITaxon:10116
+UniProt	RGD:621294	Aldh1l1	PMID:1848231		GO:0009258	10-formyltetrahydrofolate catabolic process	IDA		RGD:621294	PANTHER:PTHR11699	20210922		NCBITaxon:10116
+UniProt	UniProtKB:O75891	ALDH1L1	PMID:19933275		GO:0009258	10-formyltetrahydrofolate catabolic process	IDA		UniProtKB:O75891	PANTHER:PTHR11699	20211026		NCBITaxon:9606
+UniProt	UniProtKB:Q9NRN7	AASDHPPT	PMID:19933275		GO:0009258	10-formyltetrahydrofolate catabolic process	IMP		UniProtKB:Q9NRN7	PANTHER:PTHR12215	20211026		NCBITaxon:9606
+UniProt	UniProtKB:Q3SY69	ALDH1L2	PMID:21238436		GO:0009258	10-formyltetrahydrofolate catabolic process	IDA		UniProtKB:Q3SY69	PANTHER:PTHR11699	20211026		NCBITaxon:9606
+UniProt	UniProtKB:Q9NRN7	AASDHPPT	PMID:21238436		GO:0009258	10-formyltetrahydrofolate catabolic process	IMP		UniProtKB:Q9NRN7	PANTHER:PTHR12215	20211026		NCBITaxon:9606
+UniProt	MGI:MGI:1340024	Aldh1l1	PMID:31624291		GO:0009258	10-formyltetrahydrofolate catabolic process	IMP		MGI:MGI:1340024	PANTHER:PTHR11699	20210928		NCBITaxon:10090
+UniProt	MGI:MGI:2444680	Aldh1l2	PMID:33168096		GO:0009258	10-formyltetrahydrofolate catabolic process	IMP		MGI:MGI:2444680	PANTHER:PTHR11699	20210929		NCBITaxon:10090
