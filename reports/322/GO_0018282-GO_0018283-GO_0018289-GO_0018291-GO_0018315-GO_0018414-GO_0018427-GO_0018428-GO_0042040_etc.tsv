@@ -1,0 +1,6 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+EcoCyc	EcoCyc:G7866-MONOMER	YtfE	PMID:24740378		GO:0018283	iron incorporation into metallo-sulfur cluster	IDA		EcoCyc:G7866-MONOMER		20160129		NCBITaxon:83333
+TAIR	AGI_LocusCode:AT1G08490	NFS2	PMID:15480755		GO:0018283	iron incorporation into metallo-sulfur cluster	IDA		AGI_LocusCode:AT1G08490		20060502		NCBITaxon:3702
+EcoCyc	EcoCyc:EG10153-MONOMER	MoeA	PMID:12006571		GO:0018315	molybdenum incorporation into molybdenum-molybdopterin complex	IDA		EcoCyc:EG10153-MONOMER		20131010		NCBITaxon:83333
+TAIR	AGI_LocusCode:AT4G10100	At4g10100	PMID:11553608		GO:0018315	molybdenum incorporation into molybdenum-molybdopterin complex	IDA		AGI_LocusCode:AT4G10100		20050707		NCBITaxon:3702
+TAIR	AGI_LocusCode:AT1G16540	ABA3	PMID:11553608		GO:0018315	molybdenum incorporation into molybdenum-molybdopterin complex	IDA		AGI_LocusCode:AT1G16540		20060607		NCBITaxon:3702
