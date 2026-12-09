@@ -1,0 +1,5 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+MGI	MGI:MGI:1353448	Eif2ak1	PMID:15931390		GO:0010999	regulation of eIF2 alpha phosphorylation by heme	IGI	MGI:MGI:95513	MGI:MGI:1353448	PANTHER:PTHR11042	20090615		NCBITaxon:10090
+MGI	MGI:MGI:95513	Fech	PMID:15931390		GO:0010999	regulation of eIF2 alpha phosphorylation by heme	IGI	MGI:MGI:1353448	MGI:MGI:95513	PANTHER:PTHR11108	20090615		NCBITaxon:10090
+MGI	MGI:MGI:95513	Fech	PMID:15931390		GO:0010999	regulation of eIF2 alpha phosphorylation by heme	IMP	MGI:MGI:1858114	MGI:MGI:95513	PANTHER:PTHR11108	20090615		NCBITaxon:10090
+MGI	MGI:MGI:96021	Hbb-b1	PMID:15931390		GO:0010999	regulation of eIF2 alpha phosphorylation by heme	IMP	MGI:MGI:1857179	MGI:MGI:96021	PANTHER:PTHR11442	20090615		NCBITaxon:10090
