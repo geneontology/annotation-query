@@ -1,0 +1,2 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+MGI	MGI:MGI:88138	Bcl2	PMID:10674380		GO:0048087	positive regulation of developmental pigmentation	TAS		MGI:MGI:88138	PANTHER:PTHR11256	20220405	GO:0048066	NCBITaxon:10090
