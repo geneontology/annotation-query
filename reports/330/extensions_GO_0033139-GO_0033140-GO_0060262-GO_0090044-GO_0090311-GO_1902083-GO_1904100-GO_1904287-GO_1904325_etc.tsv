@@ -1,0 +1,2 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+SGD	SGD:S000000431	MCX1	PMID:25957689		GO:0005524	ATP binding	IDA		SGD:S000000431	PANTHER:PTHR48102	20160107	GO:1904287	NCBITaxon:559292

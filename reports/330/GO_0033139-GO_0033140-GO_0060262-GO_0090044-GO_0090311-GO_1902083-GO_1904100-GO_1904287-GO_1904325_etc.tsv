@@ -1,0 +1,18 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+MGI	MGI:MGI:97902	Ret	PMID:23872421	not	GO:0033139	regulation of peptidyl-serine phosphorylation of STAT protein	IDA		PR:P35546-1	PANTHER:PTHR24416	20170417		NCBITaxon:10090
+CACAO	MGI:MGI:107799	Gadd45a	PMID:23329839		GO:0033140	negative regulation of peptidyl-serine phosphorylation of STAT protein	IMP		MGI:MGI:107799	PANTHER:PTHR10411	20161016		NCBITaxon:10090
+CACAO	UniProtKB:P24522	GADD45A	PMID:23329839		GO:0033140	negative regulation of peptidyl-serine phosphorylation of STAT protein	IMP		UniProtKB:P24522	PANTHER:PTHR10411	20161016		NCBITaxon:9606
+UniProt	MGI:MGI:1922020	Hhatl	PMID:18081866		GO:0060262	negative regulation of N-terminal protein palmitoylation	IDA		MGI:MGI:1922020	PANTHER:PTHR13285	20080612		NCBITaxon:10090
+MGI	MGI:MGI:1097691	Hdac2	PMID:20833366		GO:0090311	regulation of protein deacetylation	IGI	MGI:MGI:1916782	MGI:MGI:1097691	PANTHER:PTHR10625	20120830		NCBITaxon:10090
+UniProt	UniProtKB:Q8N163	CCAR2	PMID:21030595		GO:0090311	regulation of protein deacetylation	IDA		UniProtKB:Q8N163	PANTHER:PTHR21237	20150510		NCBITaxon:9606
+MGI	MGI:MGI:2179326	Oxr1	PMID:26668325		GO:1902083	negative regulation of peptidyl-cysteine S-nitrosylation	IDA		MGI:MGI:2179326	PANTHER:PTHR23354	20160706		NCBITaxon:10090
+MGI	MGI:MGI:2444847	Ncoa7	PMID:26668325		GO:1902083	negative regulation of peptidyl-cysteine S-nitrosylation	IDA		MGI:MGI:2444847	PANTHER:PTHR23354	20160706		NCBITaxon:10090
+MGI	MGI:MGI:2443456	Tbc1d24	PMID:26668325		GO:1902083	negative regulation of peptidyl-cysteine S-nitrosylation	IDA		MGI:MGI:2443456	PANTHER:PTHR23353	20160706		NCBITaxon:10090
+MGI	MGI:MGI:103014	Il15	PMID:24509081		GO:1904100	positive regulation of protein O-linked glycosylation	IMP		MGI:MGI:103014	PANTHER:PTHR14356	20150414	CL:0000909	NCBITaxon:10090
+SGD	SGD:S000000431	MCX1	PMID:25957689		GO:1904287	positive regulation of protein-pyridoxal-5-phosphate linkage	IDA		SGD:S000000431	PANTHER:PTHR48102	20160107		NCBITaxon:559292
+SGD	SGD:S000000431	MCX1	PMID:25957689		GO:1904287	positive regulation of protein-pyridoxal-5-phosphate linkage	IDA		SGD:S000000431	PANTHER:PTHR48102	20191106	SGD:S000002640	NCBITaxon:559292
+UniProt	WB:WBGene00006930	vit-6	PMID:24957743		GO:1904807	negative regulation of protein oxidation	IGI	UniProtKB:O44836	WB:WBGene00006930	PANTHER:PTHR23345	20161102		NCBITaxon:6239
+UniProt	WB:WBGene00019212	zmp-2	PMID:24957743		GO:1904807	negative regulation of protein oxidation	IGI	UniProtKB:P18948	WB:WBGene00019212	PANTHER:PTHR10201	20161102		NCBITaxon:6239
+UniProt	WB:WBGene00019212	zmp-2	PMID:24957743		GO:1904807	negative regulation of protein oxidation	IMP		WB:WBGene00019212	PANTHER:PTHR10201	20161013		NCBITaxon:6239
+TAIR	AGI_LocusCode:AT3G06540	REP	PMID:15854662		GO:2000541	positive regulation of protein geranylgeranylation	IDA		AGI_LocusCode:AT3G06540		20110329		NCBITaxon:3702
+UniProt	MGI:MGI:103581	Musk	PMID:14622576		GO:2000541	positive regulation of protein geranylgeranylation	IMP		MGI:MGI:103581	PANTHER:PTHR24416	20111111		NCBITaxon:10090
